@@ -10,7 +10,30 @@
 
 ## About Chair
 
-Chair is a free salon diary for Android: stylists side by side, processing time left free, time off and bank holidays, client formulas, skin tests and photos, a waiting list, payments and takings. No subscription, no adverts, no account.
+Chair is a salon diary that knows processing time, blanks out holidays and bank holidays, keeps colour formulas and skin tests, and does the takings. Everything stays on your phone.
+
+### The diary
+
+- **Stylists side by side:** Each stylist in their own colour, by day, week or list.
+- **Processing time left free:** While a colour develops, the stylist can take another client.
+- **Time off and bank holidays:** Holidays, training and repeating blocks, and UK bank holidays shaded in seconds.
+- **Clashes and gaps:** Chair warns about double bookings and finds the next free slot.
+
+### Clients
+
+- **Everything in one place:** Visits, spend, notes, photos, colour formulas and skin tests.
+- **A waiting list:** Who wants an earlier slot, offered the gaps that suit them.
+- **Reminders from your own phone:** A text or WhatsApp message, worded your way.
+
+### Money
+
+- **Take payment:** Card, cash or transfer, with tips and products, and rebook in one tap.
+- **Takings:** Week and month, how people paid, and how full the diary was, with PDF and spreadsheet reports.
+
+### Private by design
+
+- **Encrypted on your phone:** Locked with a PIN or fingerprint. The app cannot go online.
+- **Backup you control:** A password-locked backup file, and import from a spreadsheet or your contacts.
 
 ## Download the Chair APK
 
