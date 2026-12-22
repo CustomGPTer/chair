@@ -1,6 +1,9 @@
-Chair 1.0.1 ties the app into TorusApps.com.
+Chair 1.0.2
 
-- Settings > About: version with "Developed by Jonathan Jackson", then Website and Check for updates (torusapps.com/chair/), More apps (torusapps.com), Privacy policy (torusapps.com/privacy/) and Email (hello@torusapps.com). The app still has no internet access.
-- Android 12+ start-up screen now uses the app's own background colour in light and dark mode, flowing straight into its own opening screen.
+- A failed save keeps your last good diary and offers Retry, and backups are read back before an older one is removed.
+- Clash checks count services, clean-up time and travel, including bookings you bring back.
+- Text reminders are marked as sent only once Android confirms them, and moving a booking resets its reminder.
+- Calendar copies ask which calendar to use and how much to show.
+- Importing clients gives you a list to review first, and client exports include the waiting list.
 
 Installs over the earlier version and keeps everything.
